@@ -1,0 +1,7 @@
+﻿data/
+venv/
+__pycache__/
+runs/
+.ipynb_checkpoints/
+*.zip
+yolov8n.pt

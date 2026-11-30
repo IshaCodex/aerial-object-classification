@@ -1,0 +1,7 @@
+path: C:/Users/anush/OneDrive/Documents/Project/aerial-object-classification/data/object_detection_Dataset
+train: train/images
+val: valid/images
+test: test/images
+
+nc: 2
+names: ['Bird', 'drone']

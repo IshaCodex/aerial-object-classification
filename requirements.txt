@@ -1,0 +1,11 @@
+﻿tensorflow>=2.16.0
+torch
+torchvision
+ultralytics>=8.3.0
+streamlit>=1.40.0
+scikit-learn
+numpy
+pandas
+matplotlib
+seaborn
+pillow
