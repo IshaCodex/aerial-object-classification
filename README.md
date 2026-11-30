@@ -43,3 +43,4 @@ aerial-object-classification/
 
 ## Demo Video
 - [Watch Project & Streamlit Demo Video](https://drive.google.com/file/d/1FT35rIlL57byWBVKDqbJKthoS392Vb7s/view?usp=sharing)
+-  [Watch Project & Streamlit Demo Video in Linkedin](https://lnkd.in/p/diwvN2cG)
