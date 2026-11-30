@@ -1,4 +1,4 @@
-# Aerial Object Classification & Detection (Bird vs. Drone)
+﻿# Aerial Object Classification & Detection (Bird vs. Drone)
 
 Deep learning computer vision solution that classifies aerial imagery into **Bird** or **Drone** using a Custom CNN and Transfer Learning (**MobileNetV2**, **EfficientNetB0**), performs real-time bounding-box localization with **YOLOv8n**, and deploys both capabilities in an interactive **Streamlit** web application.
 
@@ -24,18 +24,22 @@ Deep learning computer vision solution that classifies aerial imagery into **Bir
 ## Project Structure
 ```text
 aerial-object-classification/
-├── models/
-│   ├── best_classifier.keras      # Fine-tuned EfficientNetB0 (98.14% accuracy)
-│   ├── efficientnetb0_best.keras
-│   ├── mobilenetv2_best.keras
-│   ├── custom_cnn_best.keras
-│   └── yolov8_best.pt             # Fine-tuned YOLOv8n detection weights
-├── notebooks/
-│   ├── 01_eda_and_preprocessing.ipynb
-│   ├── 02_custom_cnn.ipynb
-│   ├── 03_transfer_learning.ipynb
-│   └── 04_yolov8_detection.ipynb
-├── app.py                         # Streamlit web application
-├── data.yaml                      # YOLOv8 dataset configuration
-├── requirements.txt
-└── README.md
+â”œâ”€â”€ models/
+â”‚   â”œâ”€â”€ best_classifier.keras      # Fine-tuned EfficientNetB0 (98.14% accuracy)
+â”‚   â”œâ”€â”€ efficientnetb0_best.keras
+â”‚   â”œâ”€â”€ mobilenetv2_best.keras
+â”‚   â”œâ”€â”€ custom_cnn_best.keras
+â”‚   â””â”€â”€ yolov8_best.pt             # Fine-tuned YOLOv8n detection weights
+â”œâ”€â”€ notebooks/
+â”‚   â”œâ”€â”€ 01_eda_and_preprocessing.ipynb
+â”‚   â”œâ”€â”€ 02_custom_cnn.ipynb
+â”‚   â”œâ”€â”€ 03_transfer_learning.ipynb
+â”‚   â””â”€â”€ 04_yolov8_detection.ipynb
+â”œâ”€â”€ app.py                         # Streamlit web application
+â”œâ”€â”€ data.yaml                      # YOLOv8 dataset configuration
+â”œâ”€â”€ requirements.txt
+â””â”€â”€ README.md
+
+## Demo Video
+- [Watch Project & Streamlit Demo Video](https://drive.google.com/file/d/1FT35rIlL57byWBVKDqbJKthoS392Vb7s/view?usp=sharing)
+
